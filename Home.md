@@ -60,3 +60,10 @@
     * Granular controls over devices and users.
     * Location and risk-level based access.
     * ID protection and automation capabilities.
+
+![NotebookLM Mind Map (2)](https://github.com/user-attachments/assets/d6325a7c-6d16-4311-8614-65865511cefd)
+
+![image](https://github.com/user-attachments/assets/3ff6fdda-afe8-4b91-ad01-f83c237451fd)
+
+![image](https://github.com/user-attachments/assets/c95e7335-2c40-4e32-888d-b238ebf47b38)
+
